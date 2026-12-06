@@ -1,0 +1,6 @@
+{
+  "salon": {"name": "Elite Salon (Demo)", "type": "Salon", "hours": [11, 21], "services": {"Haircut": 1500, "Beard trimming": 500, "Facial": 3000, "Hair spa": 4000}, "policy": "One appointment per hour; no advance payment in this demo."},
+  "academy": {"name": "Aicademy 360 (Demo)", "type": "Education", "hours": [10, 18], "services": {"AI course consultation": 0, "Data science consultation": 0, "Career counseling": 1000}, "policy": "Illustrative services and fees only, not actual Aicademy 360 offerings."},
+  "property": {"name": "Urban Key Realty (Demo)", "type": "Real estate", "hours": [10, 18], "services": {"Property viewing": 0, "Investment consultation": 2000, "Rental consultation": 0}, "policy": "Viewing location is arranged by staff; no financial advice or property purchase."},
+  "fitness": {"name": "Peak Fitness (Demo)", "type": "Fitness", "hours": [9, 20], "services": {"Trial session": 500, "Fitness consultation": 1000, "Personal training": 2500}, "policy": "No medical or fitness diagnosis; staff handle special requirements."}
+}
